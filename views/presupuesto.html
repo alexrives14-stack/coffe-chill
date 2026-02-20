@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Presupuesto - Coffee & Chill</title>
+    <link rel="stylesheet" href="../css/estilos.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="logo">
+          <img src="../img/logo1.png" alt="Logo" />
+          Coffee & Chill
+        </div>
+        <nav>
+          <ul>
+            <li><a href="../index.html" class="">Inicio</a></li>
+            <li><a href="./productos.html" class="">Productos</a></li>
+            <li><a href="./presupuesto.html" class="active">Presupuesto</a></li>
+            <li><a href="./contacto.html" class="">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section>
+        <h1>Solicita tu Presupuesto</h1>
+        <form action="#" method="post">
+          <label>Nombre:</label>
+          <input
+            type="text"
+            name="nombre"
+            pattern="^[A-Za-zÀ-ÿ\s]{2,}$"
+            required
+          />
+
+          <label>Email:</label>
+          <input
+            type="email"
+            name="email"
+            pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+            required
+          />
+
+          <label>Teléfono:</label>
+          <input type="tel" name="telefono" pattern="[0-9]{9}" required />
+
+          <label>Solicite más información:</label>
+          <textarea name="mensaje" rows="4" required></textarea>
+
+          <div class="checkbox-container">
+            <input type="checkbox" id="privacidad" required />
+            <label for="privacidad">Acepto la Política de Privacidad</label>
+          </div>
+
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Siguenos en redes sociales</p>
+      <p>
+        <a href="#">Facebook</a> |
+        <a href="#">Instagram</a> |
+        <a href="#">Twitter</a>
+      </p>
+      <p><a href="#">Aviso Legal</a></p>
+    </footer>
+  </body>
+</html>
